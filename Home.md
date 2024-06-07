@@ -19,7 +19,7 @@
 # Getting Started:
 # To begin using the Meta Stock Price Predictor, follow these setup instructions:
 # Step 1: Clone the repository
-#   git clone https://github.com/yourusername/MetaStockPricePredictor.git
+#   git clone https://github.com/quantumquesterious/MetaStockPricePredictor.git
 # Step 2: Install required packages
 #   pip install -r requirements.txt
 # Step 3: Run the predictor
